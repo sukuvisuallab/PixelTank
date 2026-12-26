@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "979803090101",
+    "restype": "watchface",
+    "name": "PixelTank",
+    "description": "把一个像素鱼缸戴在手腕上。给忙碌的日常一点喘息。\n\n五种颜色：墨纸、夜墨纸、月光、青瓷、珊瑚，在手环的表盘样式里切换。\n\n显示时间、日期、星期、天气、温度和电量，带静态息屏显示。",
+    "preview": [
+      "media/photo-01.jpg",
+      "media/photo-02.jpg",
+      "media/photo-03.jpg",
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03.png",
+      "media/preview-04.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "suku",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/PixelTank-Band10-1.0.0.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/PixelTank-Band9Pro-1.0.0.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
